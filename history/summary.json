@@ -4,16 +4,16 @@
     "url": "https://flixari.co",
     "icon": "https://assets.flixari.co/organizr/logo.png",
     "slug": "flixari",
-    "status": "down",
-    "uptime": "98.59%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "98.74%",
-    "uptimeMonth": "99.71%",
-    "uptimeYear": "94.16%",
-    "time": 673,
-    "timeDay": 425,
-    "timeWeek": 799,
-    "timeMonth": 732,
+    "status": "up",
+    "uptime": "98.57%",
+    "uptimeDay": "42.52%",
+    "uptimeWeek": "90.53%",
+    "uptimeMonth": "97.82%",
+    "uptimeYear": "94.00%",
+    "time": 674,
+    "timeDay": 524,
+    "timeWeek": 794,
+    "timeMonth": 722,
     "timeYear": 478,
     "dailyMinutesDown": {
       "2026-01-01": 464,
@@ -37,7 +37,6 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2025-12-11": 170,
       "2026-05-23": 123,
       "2026-07-11": 68,
       "2026-07-20": 291,
@@ -47,7 +46,8 @@
       "2026-08-19": 32,
       "2026-08-25": 32,
       "2026-12-05": 127,
-      "2026-12-10": 1
+      "2026-12-11": 653,
+      "2026-12-10": 174
     }
   },
   {
@@ -63,9 +63,9 @@
     "uptimeYear": "99.99%",
     "time": 638,
     "timeDay": 604,
-    "timeWeek": 607,
-    "timeMonth": 620,
-    "timeYear": 634,
+    "timeWeek": 626,
+    "timeMonth": 625,
+    "timeYear": 635,
     "dailyMinutesDown": {
       "2025-12-22": 34
     }
@@ -75,16 +75,16 @@
     "url": "https://plex.flixari.co/web/index.html",
     "icon": "https://assets.flixari.co/apps/plex.png",
     "slug": "plex",
-    "status": "down",
-    "uptime": "99.64%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "98.79%",
-    "uptimeMonth": "99.72%",
-    "uptimeYear": "99.50%",
+    "status": "up",
+    "uptime": "99.61%",
+    "uptimeDay": "42.54%",
+    "uptimeWeek": "90.58%",
+    "uptimeMonth": "97.83%",
+    "uptimeYear": "99.34%",
     "time": 281,
-    "timeDay": 297,
-    "timeWeek": 274,
-    "timeMonth": 274,
+    "timeDay": 269,
+    "timeWeek": 264,
+    "timeMonth": 270,
     "timeYear": 278,
     "dailyMinutesDown": {
       "2025-12-29": 19,
@@ -106,7 +106,8 @@
       "2026-08-19": 27,
       "2026-08-25": 30,
       "2026-12-05": 122,
-      "2026-12-10": 1
+      "2026-12-11": 654,
+      "2026-12-10": 174
     }
   },
   {
@@ -114,15 +115,15 @@
     "url": "https://cloud.flixari.co/login",
     "icon": "https://assets.flixari.co/apps/nextcloud.png",
     "slug": "nextcloud",
-    "status": "down",
-    "uptime": "99.13%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "98.83%",
-    "uptimeMonth": "99.73%",
-    "uptimeYear": "99.21%",
-    "time": 375,
-    "timeDay": 351,
-    "timeWeek": 373,
+    "status": "up",
+    "uptime": "99.04%",
+    "uptimeDay": "42.55%",
+    "uptimeWeek": "90.63%",
+    "uptimeMonth": "97.84%",
+    "uptimeYear": "99.05%",
+    "time": 374,
+    "timeDay": 373,
+    "timeWeek": 365,
     "timeMonth": 412,
     "timeYear": 376,
     "dailyMinutesDown": {
@@ -156,7 +157,8 @@
       "2026-08-14": 94,
       "2026-08-25": 30,
       "2026-12-05": 117,
-      "2026-12-10": 0
+      "2026-12-11": 654,
+      "2026-12-10": 174
     }
   }
 ]
